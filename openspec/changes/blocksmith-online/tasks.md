@@ -1,0 +1,10 @@
+- [ ] 1. Create the browser voxel sandbox shell
+- [ ] 1.1 Render a 3D voxel world with movement controls
+- [ ] 1.2 Add block placement and removal interactions
+- [ ] 2. Implement multiplayer server sync over WebSockets
+- [ ] 2.1 Broadcast player positions
+- [ ] 2.2 Broadcast block updates
+- [ ] 3. Implement the AI architect feature using OpenRouter
+- [ ] 3.1 Return a structured build plan from a natural-language prompt
+- [ ] 3.2 Render the plan in the client UI
+- [ ] 4. Deploy and validate the shared world plus AI flow
